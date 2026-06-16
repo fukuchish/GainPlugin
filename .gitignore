@@ -1,0 +1,9 @@
+# ビルド成果物（自動生成されるので管理不要）
+build/
+
+# VSCodeの設定（任意）
+.vscode/
+
+# Windowsのサムネイルキャッシュ
+Thumbs.db
+desktop.ini
